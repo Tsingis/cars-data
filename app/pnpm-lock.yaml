@@ -202,11 +202,11 @@ importers:
         specifier: ^3.5.0
         version: 3.5.0(@fortawesome/fontawesome-svg-core@7.3.1)(react@19.3.1)
       chart.js:
-        specifier: ^4.6.2
-        version: 4.6.2
+        specifier: ^4.6.3
+        version: 4.6.3
       chartjs-chart-treemap:
         specifier: ^5.0.2
-        version: 5.0.2(chart.js@4.6.2)
+        version: 5.0.2(chart.js@4.6.3)
       i18next:
         specifier: ^27.2.10
         version: 27.2.10(typescript@6.0.3)
@@ -1347,8 +1347,8 @@ packages:
     resolution: {integrity: sha512-/Ce6KNm3vIbWdMlNna6RVIZ/ICQxnJxCicet5LBKK9ZffBkqzDw0xh9EiKSljdRtiIQ1S1z4YgcscUUGzNCWrA==}
     engines: {node: '>=22'}
 
-  chart.js@4.6.2:
-    resolution: {integrity: sha512-xachB+pPHjp0syJi7llUBA1w3kMYl6NF3o7eVrvjnWCT+IB2zMaF2pX5UYDiwbbfsioFEIRnAjreNOMsGj5TIA==}
+  chart.js@4.6.3:
+    resolution: {integrity: sha512-KbF9XJ3USE/eqhh5yNJh5fNIu/yDtVabYaNk2SueG86wpmN4XPAp+EAiOsTMQWdvnhUEDfvqd3RJuM37cWEKXg==}
     engines: {pnpm: '>=12'}
 
   chartjs-chart-treemap@5.0.2:
@@ -4304,13 +4304,13 @@ snapshots:
 
   chalk@6.0.1: {}
 
-  chart.js@4.6.2:
+  chart.js@4.6.3:
     dependencies:
       '@kurkle/color': 0.6.6
 
-  chartjs-chart-treemap@5.0.2(chart.js@4.6.2):
+  chartjs-chart-treemap@5.0.2(chart.js@4.6.3):
     dependencies:
-      chart.js: 4.6.2
+      chart.js: 4.6.3
 
   check-more-types@2.24.0: {}
 
