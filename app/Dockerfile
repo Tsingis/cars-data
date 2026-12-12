@@ -1,13 +1,15 @@
-FROM node:24-alpine AS build
+FROM node:26-alpine AS build
 
 WORKDIR /app
 
 COPY .npmrc ./
 COPY package.json ./
+COPY pnpm-workspace.yaml ./
 COPY pnpm-lock.yaml ./
 
-RUN corepack enable && \
-    pnpm ci --ignore-scripts --frozen-lockfile
+RUN npm install -g corepack --ignore-scripts && \
+    corepack enable && \
+    pnpm ci --ignore-scripts
 
 ARG DATA_URL
 
