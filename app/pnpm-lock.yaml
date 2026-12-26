@@ -335,8 +335,8 @@ importers:
         specifier: ^8.4.6
         version: 8.4.6(@types/node@26.6.11)(yaml@2.9.1)
       vite-plugin-checker:
-        specifier: ^1.1.0
-        version: 1.1.0(@biomejs/biome@2.6.12)(eslint@10.17.0(supports-color@8.1.1))(optionator@0.9.4)(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.11)(yaml@2.9.1))
+        specifier: ^1.2.0
+        version: 1.2.0(@biomejs/biome@2.6.12)(eslint@10.17.0(supports-color@8.1.1))(optionator@0.9.4)(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.11)(yaml@2.9.1))
       vitest:
         specifier: ^5.1.2
         version: 5.1.2(@types/node@26.6.11)(jsdom@31.3.0)(vite@8.4.6(@types/node@26.6.11)(yaml@2.9.1))
@@ -1484,10 +1484,6 @@ packages:
   check-more-types@2.24.0:
     resolution: {integrity: sha512-Pj779qHxV2tuapviy1bSZNEL1maXr13bPYpsvSDB68HlYcYuhlDrmGd63i0JHMCLKzc7rUSNIrpdJlhVlNwrxA==}
     engines: {node: '>= 0.8.0'}
-
-  chokidar@6.0.0:
-    resolution: {integrity: sha512-Ec2Z7wpcKBiMpR7DxteoqS/sq5G5d2A4fpxzPv6+fD7xNNdrTghn7L11YwV5EN1B3i72Erc3XVT5FkWIDx90+A==}
-    engines: {node: '>= 22.22'}
 
   chrome-remote-interface@0.33.3:
     resolution: {integrity: sha512-zNnn0prUL86Teru6UCAZ1yU1XeXljHl3gj7OrfPcarEfU62OUU4IujDPdTDW3dAWwRqN3ZMG/Chhkh2gPL/wiw==}
@@ -2823,10 +2819,6 @@ packages:
     resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
 
-  readdirp@5.1.1:
-    resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
-    engines: {node: '>= 20.19.0'}
-
   redent@3.0.0:
     resolution: {integrity: sha512-6tDA8g98We0zd0GvVeMT9arEOnTw9qM03L9cJXaCjrip1OO764RDBLBfrB4cwzNGDj5OA5ioymC9GkizgWJDUg==}
     engines: {node: '>=8'}
@@ -3237,8 +3229,8 @@ packages:
   verror@1.10.0:
     resolution: {integrity: sha512-ZZKSmDAEFOijERBLkmYfJ+vmk3w+7hOLYDNkRCuRuMJGEmqYNCNLyBBFwWKVMhfwaEF3WOd0Zlw86U/WC/+nYw==}
 
-  vite-plugin-checker@1.1.0:
-    resolution: {integrity: sha512-div6bd92uVpoTNUm3WYqlFQnc9MvAX8urim8VYjk14+15wzsefxs3DFO1S2WTlF1Gtg+4IWkfcsbyhqarQsusQ==}
+  vite-plugin-checker@1.2.0:
+    resolution: {integrity: sha512-zrdJysXIgvGSOCIPqkrLuTPkj+CbL4pa6xbQG7uwctmr6A1QX5dwWOvJKbs0oghXDtUhGHkk+AVH3Kr5ic3wRg==}
     engines: {node: ^22.22.0 || >=24.11.0}
     peerDependencies:
       '@biomejs/biome': '>=2.4.12'
@@ -4489,10 +4481,6 @@ snapshots:
       chart.js: 4.6.4
 
   check-more-types@2.24.0: {}
-
-  chokidar@6.0.0:
-    dependencies:
-      readdirp: 5.1.1
 
   chrome-remote-interface@0.33.3:
     dependencies:
@@ -5946,8 +5934,6 @@ snapshots:
 
   react@19.3.1: {}
 
-  readdirp@5.1.1: {}
-
   redent@3.0.0:
     dependencies:
       indent-string: 4.0.0
@@ -6478,10 +6464,9 @@ snapshots:
       core-util-is: 1.0.2
       extsprintf: 1.3.0
 
-  vite-plugin-checker@1.1.0(@biomejs/biome@2.6.12)(eslint@10.17.0(supports-color@8.1.1))(optionator@0.9.4)(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.11)(yaml@2.9.1)):
+  vite-plugin-checker@1.2.0(@biomejs/biome@2.6.12)(eslint@10.17.0(supports-color@8.1.1))(optionator@0.9.4)(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.11)(yaml@2.9.1)):
     dependencies:
       '@babel/code-frame': 8.0.6
-      chokidar: 6.0.0
       clickable-path: 0.1.1
       picomatch: 4.0.7
       tinyexec: 1.3.1
