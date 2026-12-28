@@ -11,7 +11,22 @@
   "rebaseWhen": "conflicted",
   "enabledManagers": [
     "npm",
-    "dockerfile"
+    "dockerfile",
+    "custom.regex"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/(^|/)pyproject\\.toml$/"
+      ],
+      "matchStrings": [
+        "(?:^|\\n)\\s*poetry-plugin-export\\s*=\\s*[\"'](?<currentValue>[^\"']+)[\"']"
+      ],
+      "depNameTemplate": "poetry-plugin-export",
+      "datasourceTemplate": "pypi",
+      "versioningTemplate": "pep440"
+    }
   ],
   "packageRules": [
     {
@@ -55,6 +70,18 @@
       "commitMessageExtra": "to {{{prettyNewVersion}}}",
       "groupName": "playwright",
       "enabled": true
+    },
+    {
+      "matchManagers": [
+        "custom.regex"
+      ],
+      "matchPackageNames": [
+        "poetry-plugin-export"
+      ],
+      "rangeStrategy": "bump",
+      "commitMessageAction": "Update",
+      "commitMessageTopic": "poetry-plugin-export",
+      "commitMessageExtra": "to {{{prettyNewVersion}}}"
     }
   ]
 }
