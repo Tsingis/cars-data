@@ -17,7 +17,7 @@ python = "^3.15"
 min-release-age = 1
 
 [tool.poetry.group.main.dependencies]
-numpy = "2.5.5"
+numpy = "2.6.0"
 pandas = "3.1.2"
 pydantic = "2.14.4"
 
