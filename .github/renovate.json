@@ -9,10 +9,18 @@
     "* 21-22 * * 3"
   ],
   "rebaseWhen": "conflicted",
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": [
+      "* 21-22 * * 4"
+    ],
+    "commitMessageAction": "Update poetry lockfile"
+  },
   "enabledManagers": [
     "npm",
     "dockerfile",
-    "custom.regex"
+    "custom.regex",
+    "poetry"
   ],
   "customManagers": [
     {
@@ -34,6 +42,30 @@
         "packageManager"
       ],
       "enabled": true
+    },
+    {
+      "matchManagers": [
+        "poetry"
+      ],
+      "enabled": false
+    },
+    {
+      "matchManagers": [
+        "poetry"
+      ],
+      "matchUpdateTypes": [
+        "lockFileMaintenance"
+      ],
+      "enabled": true
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchUpdateTypes": [
+        "lockFileMaintenance"
+      ],
+      "enabled": false
     },
     {
       "matchManagers": [
