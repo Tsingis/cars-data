@@ -2,19 +2,23 @@
 requires = ["poetry-core>=2.0.0"]
 build-backend = "poetry.core.masonry.api"
 
-[tool.poetry]
+[project]
 name = "cars-data"
 version = "1.0.0"
+requires-python = ">=3.15,<4.0"
+dynamic = ["dependencies"]
+
+[tool.poetry]
 packages = [{include = "src"}]
 
 [[tool.poetry.source]]
 name = "pypi"
 
-[tool.poetry.dependencies]
-python = "^3.15"
-
 [solver]
 min-release-age = 1
+
+[tool.poetry.dependencies]
+python = "^3.15"
 
 [tool.poetry.group.main.dependencies]
 numpy = "2.6.0"
