@@ -324,8 +324,8 @@ importers:
         specifier: ^1.66.1
         version: 1.66.1
       start-server-and-test:
-        specifier: ^3.0.13
-        version: 3.0.13(supports-color@8.1.1)
+        specifier: ^3.0.14
+        version: 3.0.14(supports-color@8.1.1)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -3003,8 +3003,8 @@ packages:
     resolution: {integrity: sha512-XlkWvfIm6RmsWtNJx+uqtKLS8eqFbxUg0ZzLXqY0caEy9l7hruX8IpiDnjsLavoBgqCCR71TqWO8MaXYheJ3RQ==}
     engines: {node: '>=10'}
 
-  start-server-and-test@3.0.13:
-    resolution: {integrity: sha512-Zlgm0u/S+J9XOPljvr2M/cOWCG4BasrNLnBBr/rCK/EWmmTF2c5+P4CCALQNwwmJHovvgsS8aGlmze2ybYUn3g==}
+  start-server-and-test@3.0.14:
+    resolution: {integrity: sha512-O6zDpg8S/5Gsi7LgbML7U6N9BgbVJibuSGTSN6IGV0Y0iN2CzIa+yGAfgOJfWTrpjd+pkeecuac70BppUxMluA==}
     engines: {node: ^22 || >=24}
     hasBin: true
 
@@ -6151,7 +6151,7 @@ snapshots:
     dependencies:
       escape-string-regexp: 2.0.0
 
-  start-server-and-test@3.0.13(supports-color@8.1.1):
+  start-server-and-test@3.0.14(supports-color@8.1.1):
     dependencies:
       arg: 5.0.2
       check-more-types: 2.24.0
